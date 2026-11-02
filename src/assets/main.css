@@ -1,0 +1,14 @@
+:root {
+    --engDeptGreen: #676E3D;
+    --engDeptLightGreen: #d2d2b8;
+    --engDeptMidGreen: #919355;
+    --grayLight: #f5f6f6;
+    --redAccent: #cc0000;
+}
+
+body {
+    background-color: #292827;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    width: 100%;
+}
