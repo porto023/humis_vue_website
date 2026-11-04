@@ -1,4 +1,7 @@
 <script setup>
+import BottomNav from '@/components/icons/BottomNav.vue';
+import TopNav from '@/components/icons/TopNav.vue';
+
 
 </script>
 
@@ -6,9 +9,14 @@
     <section class="container">
 
         <header>
-            <a href="index.html">
+            <router-link :to=" { name: 'home' }">
                 <img src="@/assets/files/historyHeader.gif" alt="HUMIS Project">
-            </a>
+            </router-link>
+            
+            <!-- <a href="index.html">
+                <img src="@/assets/files/historyHeader.gif" alt="HUMIS Project">
+            </a> -->
+            
             <img src="@/assets/files/histBooks01.jpg" alt="Books on table">
         </header>
 
@@ -50,7 +58,7 @@
                     </label>
                 </nav>
 
-                <nav class="minor top">
+                <!-- <nav class="minor top">
                     <a href="#">Campus Directory</a>
                     <a href="#">Department Calendar</a>
                     <a href="contact-us.html">Contact Us</a>
@@ -58,19 +66,21 @@
                     <a href="#">
                         <img src="@/assets/files/u_small.gif" alt="U of U logo" />
                     </a>
-                </nav>
+                </nav> -->
+
+                <top-nav></top-nav>
 
                 <main>
-                    page contents
-
                     <slot></slot>
                 </main>
 
-                <nav class="minor bottom">
+                <!-- <nav class="minor bottom">
                     <a href="#">Disclaimer</a>
                     <a href="#">Text Only</a>
                     <a href="#">Webmaster</a>
-                </nav>
+                </nav> -->
+
+                <bottom-nav></bottom-nav>
 
 
             </section>
@@ -89,7 +99,6 @@ section.container {
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
-    max-width: 780px;
 
     header {
         img {
@@ -407,7 +416,6 @@ section.container {
                     min-height: 500px;
                 }
             }
-
         }
     }
 }

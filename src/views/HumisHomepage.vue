@@ -1,9 +1,12 @@
 <script setup>
+import BottomNav from '@/components/icons/BottomNav.vue';
+import TopNav from '@/components/icons/TopNav.vue';
+
 
 </script>
 
 <template>
-<div class="container">
+<section class="container">
 
     <header>
         <img src="@/assets/files/historyHome.gif" alt="U of U History Department Logo">
@@ -11,7 +14,7 @@
     </header>
 
     <section class="middle">
-        <nav>
+        <!-- <nav>
             <a href="#">Campus Directory</a>
             <a href="#">Department Calendar</a>
             <a href="contact-us.html">Contact Us</a>
@@ -19,7 +22,9 @@
             <a href="#">
                 <img src="@/assets/files/u_small.gif" alt="U of U logo"/>
             </a>
-        </nav>
+        </nav> -->
+
+        <TopNav></TopNav>
 
         <nav class="drop-down-menu">
             <label for="major-navigation">
@@ -71,26 +76,18 @@
             <div style="clear: both;"></div>
         </div>
 
-        <nav class="bottom">
-            <a href="#">Disclaimer</a>
-            <a href="#">Text Only</a>
-            <a href="#">Webmaster</a>
-        </nav>
+        <BottomNav></BottomNav>
     </section>
 
     <footer>
         380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
     </footer>
 
-</div>
+</section>
 </template>
 
 <style scoped>
-div.container {
-        min-width: 390px;
-        max-width: 780px;
-        margin: 0 auto;
-        background-color: white;
+section.container {
 
         header {
             img {
@@ -106,7 +103,7 @@ div.container {
             background-repeat: no-repeat;
             background-position: bottom right;
             
-            > nav {
+            /* > nav {
                 text-align: center;
                 font-size: 10px;
                 text-transform: uppercase;
@@ -143,7 +140,7 @@ div.container {
                 &.bottom {
                     text-transform: lowercase;
                 }
-            }
+            } */
         }
 
         div.green-box {
@@ -186,7 +183,7 @@ div.container {
 
             section.middle {
                 > nav { /* nav child */
-                    text-align: right; /* override propery */
+                    /* text-align: right; override propery */
 
                     &.drop-down-menu {
                         display: none;
