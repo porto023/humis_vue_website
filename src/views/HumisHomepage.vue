@@ -1,5 +1,6 @@
 <script setup>
 import BottomNav from '@/components/icons/BottomNav.vue';
+import LeftNav from '@/components/icons/LeftNav.vue';
 import TopNav from '@/components/icons/TopNav.vue';
 
 
@@ -24,6 +25,7 @@ import TopNav from '@/components/icons/TopNav.vue';
             </a>
         </nav> -->
 
+
         <TopNav></TopNav>
 
         <nav class="drop-down-menu">
@@ -43,7 +45,7 @@ import TopNav from '@/components/icons/TopNav.vue';
 
         <div class="green-box">
             <aside class="left-side">
-                <nav class="left-nav">
+                <!-- <nav class="left-nav">
                     <a href="about-us.html">About Us</a>
                     <a href="faculty-staff.html">Faculty &amp; Staff</a>
                     <a href="#">Undergradute Students</a>
@@ -52,7 +54,8 @@ import TopNav from '@/components/icons/TopNav.vue';
                     <a href="news-announcements.html">News &amp; Announcements</a>
                     <a href="#">Friends &amp; Alumni</a>
                     <a href="contact-us.html">Contact Us</a>
-                </nav>
+                </nav> -->
+                <LeftNav></LeftNav>
             </aside>
             <main>
                 <img src="@/assets/files/women_w_pottery.jpg" alt="Women with pottery">
@@ -199,7 +202,7 @@ section.container {
                             float: left;
                             width: 30%;
 
-                            nav {
+                            /* nav {
                                 a {
                                     display: block;
                                     text-transform: uppercase;
@@ -216,7 +219,7 @@ section.container {
                                     }
 
                                 }
-                            }
+                            } */
                         }
                     }
 

@@ -1,5 +1,6 @@
 <script setup>
 import BottomNav from '@/components/icons/BottomNav.vue';
+import LeftNav from '@/components/icons/LeftNav.vue';
 import TopNav from '@/components/icons/TopNav.vue';
 
 
@@ -16,14 +17,14 @@ import TopNav from '@/components/icons/TopNav.vue';
             <!-- <a href="index.html">
                 <img src="@/assets/files/historyHeader.gif" alt="HUMIS Project">
             </a> -->
-            
+
             <img src="@/assets/files/histBooks01.jpg" alt="Books on table">
         </header>
 
         <section class="middle">
 
             <div class="left-side">
-                <nav class="left-nav">
+                <!-- <nav class="left-nav">
                     <a class="active" href="about-us.html">About Us</a>
                     <a href="faculty-staff.html">Faculty &amp; Staff</a>
                     <a href="#">Undergradute Students</a>
@@ -32,7 +33,9 @@ import TopNav from '@/components/icons/TopNav.vue';
                     <a href="news-announcements.html">News &amp; Announcements</a>
                     <a href="#">Friends &amp; Alumni</a>
                     <a href="contact-us.html">Contact Us</a>
-                </nav>
+                </nav> -->
+                
+                <left-nav></left-nav>
 
                 <div class="login-links">
                     <img src="@/assets/files/login-humis.gif" alt="Log In to HUMIS">
@@ -81,7 +84,6 @@ import TopNav from '@/components/icons/TopNav.vue';
                 </nav> -->
 
                 <bottom-nav></bottom-nav>
-
 
             </section>
         </section>
@@ -316,7 +318,7 @@ section.container {
                 background-color: var(--grayLight);
                 padding-bottom: 20px;
 
-                nav.left-nav {
+                /* nav.left-nav {
                     margin: 20px 20px 0;
 
                     a {
@@ -338,7 +340,7 @@ section.container {
                             font-weight: 800;
                         }
                     }
-                }
+                } */
 
                 div.login-links {
                     display: flex;
