@@ -6,17 +6,11 @@ const myRouter = useRouter()
 
 <template>
     <nav class="left-nav">
-        <router-link :to=" { name: 'about' } ">About Us</router-link>
-        <a href="faculty-staff.html">Faculty &amp; Staff</a>
-        <a href="#">Undergradute Students</a>
-        <a href="#">Graduate Students</a>
-        <a href="courses-syllabi.html">Courses &amp; Syllabi</a>
-        <a href="news-announcements.html">News &amp; Announcements</a>
-        <a href="#">Friends &amp; Alumni</a>
-        <router-link :to=" { name: 'contact-us' } ">Contact Us</router-link>
 
-        <router-link v-for="(route, index) in myRouter.options.routes" 
+
+        <router-link v-for="(route, index) in myRouter.options.routes.filter(route => route.meta.HideMe !== true)" 
             v-text="route.meta.PrettyName"
+            :key="index"
             :to="{ name: route.name }"/>
     </nav>
 </template>
