@@ -1,10 +1,11 @@
-<script scoped>
+<script setup>
+import { useRouter } from 'vue-router';
 
+const myRouter = useRouter()
 </script>
 
 <template>
     <nav class="left-nav">
-        <!-- <a class="active" href="about-us.html">About Us</a> -->
         <router-link :to=" { name: 'about' } ">About Us</router-link>
         <a href="faculty-staff.html">Faculty &amp; Staff</a>
         <a href="#">Undergradute Students</a>
@@ -12,8 +13,11 @@
         <a href="courses-syllabi.html">Courses &amp; Syllabi</a>
         <a href="news-announcements.html">News &amp; Announcements</a>
         <a href="#">Friends &amp; Alumni</a>
-        <!-- <a href="contact-us.html">Contact Us</a> -->
         <router-link :to=" { name: 'contact-us' } ">Contact Us</router-link>
+
+        <router-link v-for="(route, index) in myRouter.options.routes" 
+            v-text="route.meta.PrettyName"
+            :to="{ name: route.name }"/>
     </nav>
 </template>
 
