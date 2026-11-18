@@ -42,14 +42,14 @@ section.two-column-layout {
         border: 1px solid red;
         &.left-side {
             display: flex;
-            width: 25%;
+            width: 30%;
             border: 1px dashed green;
             flex-direction: column;
             justify-content: space-between;
         }
     
         &.right-side {
-            width: 75%;
+            width: 70%;
             border: 1px dashed blue;
         }
     }

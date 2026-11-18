@@ -1,0 +1,91 @@
+body {
+    font-size: 12px; /* 16px = 1rem, which is default size at browser level. 2rem is double that */
+}
+
+main {
+    p {
+        text-align: justify;
+
+        &.m-0 {
+            margin: 0;
+        }
+    }
+
+    
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--redAccent);
+        text-transform: uppercase;
+        margin-top: 0;
+        hyphens: auto;
+        overflow-wrap: break-word;
+        
+        &.mb-0 {
+            margin-bottom: 0;
+        }
+
+        &.mt-15 {
+            margin-top: 15px;
+        }
+
+        &.black {
+            color: black;
+        }
+
+        &.capcase {
+            text-transform: capitalize;
+        }
+
+        &.lc {
+            text-transform: lowercase;
+        }
+
+        &.reg {
+            font-weight: 400;
+        }
+
+        &.light {
+            font-weight: 10;
+        }
+
+        &.ital {
+            font-style: italic;
+        }
+
+        &.regcase {
+            text-transform: none;
+        }
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    h3 {
+        font-size: 1.18rem;
+    }
+    
+    h4 {
+        font-size: 1rem;
+    }
+
+    h5 {
+        font-size: 0.875rem;
+    }
+    
+    h6 {
+        font-size: 0.75rem;
+    }
+    
+    
+    a.undecorated-link {
+        text-decoration: none;
+    }
+
+    a.red {
+        color: var(--redAccent);
+    }
+}
