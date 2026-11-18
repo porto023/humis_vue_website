@@ -19,7 +19,6 @@ import FacultyNav from './FacultyNav.vue';
             </template>
 
             <template #right-side>
-                all other content for staff
                 <RouterView/>
             </template>
         </TwoColumnLayout>

@@ -7,9 +7,9 @@
         <h4>Faculty &amp; Staff</h4>
 
         <div class="links">
-            <a href="#">New Faculty</a>
-            <a href="#">Faculty Listing</a>
-            <a href="#">Staff Listing</a>
+            <RouterLink :to="{ name: 'new-faculty' }">New Faculty</RouterLink>
+            <RouterLink :to="{ name: 'faculty-listing' }">Faculty Listing</RouterLink>
+            <RouterLink :to="{ name: 'staff-listing' }">Staff Listing</RouterLink>
         </div>
     </section>
 </template>
@@ -28,6 +28,10 @@ section.faculty-nav {
 
             &:hover {
                 text-decoration: underline;
+            }
+
+            &.router-link-exact-active {
+                font-weight: bold;
             }
         }
     }

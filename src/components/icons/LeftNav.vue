@@ -34,8 +34,9 @@ nav.left-nav {
             text-decoration: underline;
         }
 
-        &.active {
-            font-weight: 800;
+        &.router-link-active {
+            font-weight: bold;
+            font-size: 12px;
         }
     }
 }
