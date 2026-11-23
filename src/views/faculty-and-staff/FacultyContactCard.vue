@@ -1,6 +1,6 @@
 <script setup>
 const props = defineProps({
-    TheirInfo: {
+    theirInfo: {
         type: Object,
         required: true,
     }
@@ -9,12 +9,12 @@ const props = defineProps({
 
 <template>
     <p class="faculty-contact-card">
-        <span class="name">{{ props.TheirInfo.fName }}
-        {{ props.TheirInfo.lName }}</span>
-        <span class="title">{{ props.TheirInfo.title }}</span>
-        <span class="address">{{ props.TheirInfo.address }}</span>
-        <a :href="'tel: ' + props.TheirInfo.phone" v-text="props.TheirInfo.phone"></a>
-        <a :href="'mailto: ' + props.TheirInfo.email" v-text="props.TheirInfo.email"></a>
+        <span class="name">{{ props.theirInfo.first_name }}
+        {{ props.theirInfo.last_name }}</span>
+        <span class="title">{{ props.theirInfo.title }}</span>
+        <span class="address">{{ props.theirInfo.address }}</span>
+        <a :href="'tel: ' + props.theirInfo.phone_number" v-text="props.theirInfo.phone_number"></a>
+        <a :href="'mailto: ' + props.theirInfo.email" v-text="props.theirInfo.email"></a>
     </p>
 </template>
 

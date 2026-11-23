@@ -3,38 +3,38 @@ import FacultyContactCard from './FacultyContactCard.vue';
 
 
 const eHinderaker = {
-    fName: 'Eric',
-    lName: 'Hinderaker',
+    first_name: 'Eric',
+    last_name: 'Hinderaker',
     title: 'Department Chair',
     address: '308 Carlson Hall',
-    phone: '581-5685',
+    phone_number: '581-5685',
     email: 'ehinderaker@history.utah.edu',
 }
 
 const aBiesinger = {
-    fName: 'Amanda',
-    lName: 'Biesinger',
+    first_name: 'Amanda',
+    last_name: 'Biesinger',
     title: 'Undergraduate Advisor',
     address: '211 Carlson Hall',
-    phone: '581-6420',
+    phone_number: '581-6420',
     email: 'amanda.biesinger@utah.edu',
 }
 
 const rHorn = {
-    fName: 'Rebecca',
-    lName: 'Horn',
+    first_name: 'Rebecca',
+    last_name: 'Horn',
     title: 'Associate Chair',
     address: '211 Carlson Hall',
-    phone: '581-5294',
+    phone_number: '581-5294',
     email: 'rebecca.horn@history.utah.edu',
 }
 
 const lAdams = {
-    fName: 'Lindsay',
-    lName: 'Adams',
+    first_name: 'Lindsay',
+    last_name: 'Adams',
     title: 'Graduate Director',
     address: '211 Carlson Hall',
-    phone: '581-8592',
+    phone_number: '581-8592',
     email: 'winthrop.adams@utah.edu',
 }
 
@@ -42,7 +42,7 @@ const faculty = [eHinderaker, aBiesinger, rHorn, lAdams]
 </script>
 
 <template>
-    <faculty-contact-card v-for="person in faculty" :TheirInfo="person"/>
+    <faculty-contact-card v-for="person in faculty" :theirInfo="person"/>
 </template>
 
 <style scoped>
