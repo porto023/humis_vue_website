@@ -22,3 +22,29 @@ body {
         
     }
 }
+
+a.router-link-exact-active {
+  font-weight: bold;
+}
+
+main {
+    .pull {
+        display: inline-block;
+        width: 50%;
+        text-align: center;
+        padding: 20px;
+
+        &.right {
+            float: right;
+       }
+
+        &.left {
+            float: left;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+    }
+}

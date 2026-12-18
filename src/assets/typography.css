@@ -86,6 +86,10 @@ main {
         text-decoration: none;
     }
 
+    a.bold {
+        font-weight: bold;
+    }
+
     a.red {
         color: var(--redAccent);
     }

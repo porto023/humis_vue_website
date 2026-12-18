@@ -17,10 +17,8 @@ const name = ref('')
 <template>
 <h5>{{ props.type }} Listing</h5>
 
-<p>Value of name variable: {{ name }}</p>
-
 <label>
-    Search by name: 
+    <h6>FIND A FACULTY MEMBER:</h6> 
     <input type="text" v-model="name"/>
 </label>
 
@@ -36,10 +34,10 @@ const name = ref('')
 </template>
 
 <style scoped>
-/* @media screen and (width < 700px) {
+@media screen and (width < 700px) {
     .faculty-contact-card {
-        font-size: 1rem;
+        font-size: 1rem !important;
 
     }
-} */
+}
 </style>

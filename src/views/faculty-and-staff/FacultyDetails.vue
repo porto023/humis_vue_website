@@ -39,7 +39,6 @@ watch(
 
 <style scoped>
 div.container {
-    border: 1px solid red;
 
     img {
         float: left;
